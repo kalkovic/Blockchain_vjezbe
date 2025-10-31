@@ -1,0 +1,21 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.0;
+
+contract StudentRecord{
+    struct Student{
+        string name;
+        uint grade;
+    }
+
+    mapping ( uint => Student ) public students;
+    uint public count;
+
+    function addStudent(string memory _name, uint _grade) public{
+        students[count] = Student(_name, _grade);   
+        count++;    
+    }
+    function updateGrade(uint _id, uint _newGrade) public {
+        require(_id < count, "Student ne postoji.");
+        students[_id].grade = _newGrade;
+    }
+}
