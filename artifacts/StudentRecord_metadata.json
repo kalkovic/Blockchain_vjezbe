@@ -6,6 +6,11 @@
 	"output": {
 		"abi": [
 			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
 				"inputs": [
 					{
 						"internalType": "string",
@@ -31,6 +36,19 @@
 						"internalType": "uint256",
 						"name": "",
 						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "owner",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
 					}
 				],
 				"stateMutability": "view",
@@ -107,11 +125,11 @@
 	},
 	"sources": {
 		"vjezbe_2/StudentRecords.sol": {
-			"keccak256": "0x03d98a7d9b6650049f201369b8e05314a1702a2655cf6fc936ad81ef57962cbd",
+			"keccak256": "0x9ec13d39b857627ab37d470cfc3edf2f3a8176663b9e0c3793174af59a307961",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://96128781b7363e2048f03742461b5099672aff339b7c8bb0278f5b60d056f4c7",
-				"dweb:/ipfs/QmcSbQjggUnFqVH6QjEE6k1iPudVoC619X5gcLDpDhLAw7"
+				"bzz-raw://87f0bc91b3e29d1d1a1ce0c6ca0fcd6e0b409d83177a867fbed8275dce2fbf0c",
+				"dweb:/ipfs/QmbSHJy7CgHgNtDexE6y95jvXzwcHRNdcKpDABE3cT8rre"
 			]
 		}
 	},

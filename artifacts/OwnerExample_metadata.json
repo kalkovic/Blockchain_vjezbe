@@ -1,0 +1,77 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_newOwner",
+						"type": "address"
+					}
+				],
+				"name": "changeOwner",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "owner",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"vjezbe_3/konst.sol": "OwnerExample"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"vjezbe_3/konst.sol": {
+			"keccak256": "0xab2e7059822f197e5f52dc71199ac7fbc28ab13d793b2713f52d5bdcbe4a4f8f",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://60fdadad4f0fcc11bf41bc14f8c601cd057bd4d0af44c27abe7a5b0501cfc68d",
+				"dweb:/ipfs/QmXTEmELgjpA9gN5aNERa1AQRxaYttaPh14gk9zsLPpVTR"
+			]
+		}
+	},
+	"version": 1
+}
